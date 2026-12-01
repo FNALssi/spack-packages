@@ -18,6 +18,7 @@ class PyRucioClients(PythonPackage):
 
     license("Apache-2.0", checked_by="wdconinc")
 
+    version("41.5.3", sha256="686642f22923ce8a178f37b9783fb6b575d59ce0c6cae308a110e288344f3b22")
     version("40.2.0", sha256="0bbd4ef128b2dc0664dadee51a222f29c6eb4ff1b4d26ef0f597f73095de7c98")
     version("39.0.0", sha256="a83632897cfc2cc9052848b1b795fb71b2cf8d0a7920a6cff1f7367874bac72a")
     version("38.5.1", sha256="3cfe97c5e5996cfc5861b259ff0bed3369e7379bcaa826b6d181ee5b939ac401")
