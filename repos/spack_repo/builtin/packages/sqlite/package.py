@@ -276,6 +276,9 @@ class AutotoolsBuilder(autotools.AutotoolsBuilder):
         if "+column_metadata" in self.spec:
             args.append("CPPFLAGS=-DSQLITE_ENABLE_COLUMN_METADATA=1")
 
+        if self.spec.satisfies("@3.49: platform=linux"):
+            args.append("--soname=legacy")
+
         return args
 
     @run_after("install")
